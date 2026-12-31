@@ -8,4 +8,5 @@ Data Analyst & Business Intelligence enthusiast based in Noida.
 
 ---
 ### Daily Learning Log
-- **Dec 31, 2026:** Set up my GitHub Profile README.
+- **Dec 30, 2026:** Completed **ML Day 1** — AI vs ML, learning types, Regression vs Classification, ML workflow, and core terminology.
+- **Dec 31, 2026:** Set up my GitHub Profile README & completed **ML Day 2** — Statistics basics, Mean/Median/Mode, Variance, SD, and Probability with NumPy.
